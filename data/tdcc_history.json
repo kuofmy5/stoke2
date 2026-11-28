@@ -1,7 +1,7 @@
 {
   "source": "TDCC 集保戶股權分散表開放資料",
   "threshold": "400,001 股以上（持股分級第 12～16 級）",
-  "updated_at_utc": "2026-11-21T03:21:59.305719+00:00",
+  "updated_at_utc": "2026-11-28T03:23:50.183391+00:00",
   "records": [
     {
       "date": "2026-11-13",
@@ -14,6 +14,11 @@
       "large_holder_percent": 68.61
     },
     {
+      "date": "2026-11-27",
+      "stock_code": "2303",
+      "large_holder_percent": 68.12
+    },
+    {
       "date": "2026-11-13",
       "stock_code": "2330",
       "large_holder_percent": 86.95
@@ -24,6 +29,11 @@
       "large_holder_percent": 86.89
     },
     {
+      "date": "2026-11-27",
+      "stock_code": "2330",
+      "large_holder_percent": 86.85
+    },
+    {
       "date": "2026-11-13",
       "stock_code": "2345",
       "large_holder_percent": 70.23
@@ -32,6 +42,11 @@
       "date": "2026-11-20",
       "stock_code": "2345",
       "large_holder_percent": 70.43
+    },
+    {
+      "date": "2026-11-27",
+      "stock_code": "2345",
+      "large_holder_percent": 70.82
     }
   ]
 }
